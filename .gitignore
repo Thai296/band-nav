@@ -1,0 +1,18 @@
+# Python
+tools/**/.venv/
+__pycache__/
+*.pyc
+
+# Band pairing keys and Mi Fitness exports: never commit
+*.db
+*.sqlite
+*.sqlite3
+**/keys/
+**/*authkey*
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

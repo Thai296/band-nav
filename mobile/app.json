@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "BandNav",
+    "slug": "band-nav",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.thai296.bandnav",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "BandNav connects to your band to show directions and maps.",
+        "NSLocationWhenInUseUsageDescription": "BandNav uses your location to guide you to your destination.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "BandNav keeps guiding you on your band while your iPhone is locked.",
+        "UIBackgroundModes": [
+          "bluetooth-central",
+          "location"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.thai296.bandnav"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
