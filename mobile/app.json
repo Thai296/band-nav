@@ -10,13 +10,7 @@
       "supportsTablet": false,
       "bundleIdentifier": "com.thai296.bandnav",
       "infoPlist": {
-        "NSBluetoothAlwaysUsageDescription": "BandNav connects to your band to show directions and maps.",
-        "NSLocationWhenInUseUsageDescription": "BandNav uses your location to guide you to your destination.",
-        "NSLocationAlwaysAndWhenInUseUsageDescription": "BandNav keeps guiding you on your band while your iPhone is locked.",
-        "UIBackgroundModes": [
-          "bluetooth-central",
-          "location"
-        ]
+        "NSLocationWhenInUseUsageDescription": "BandNav uses your location to guide you to your destination."
       }
     },
     "android": {
@@ -31,6 +25,25 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "isIosBackgroundLocationEnabled": true,
+          "locationAlwaysAndWhenInUsePermission": "BandNav keeps guiding you on your band while your iPhone is locked.",
+          "locationWhenInUsePermission": "BandNav uses your location to guide you to your destination."
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "modes": [
+            "central"
+          ],
+          "bluetoothAlwaysPermission": "BandNav connects to your band to show directions and maps."
+        }
+      ]
+    ]
   }
 }

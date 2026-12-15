@@ -1,5 +1,8 @@
 import { registerRootComponent } from 'expo';
 
+// Must load before the app registers: defines the background location task
+// (and creates the BLE manager with state restoration) at module load time.
+import './src/locationTask';
 import App from './App';
 
 // registerRootComponent calls AppRegistry.registerComponent('main', () => App);
